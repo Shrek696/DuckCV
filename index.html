@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self' https://cdn.jsdelivr.net https://huggingface.co https://*.hf.co https://*.huggingface.co; font-src 'self' blob: data: https://cdn.jsdelivr.net; img-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>DuckCV — Design your own CV. Completely free.</title>
+  <link rel="icon" type="image/png" href="./assets/duck.png">
+  <link rel="stylesheet" href="./web/ui/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ==================== START VIEW ==================== -->
+  <div id="start-view" class="start-view">
+    <header class="site-header">
+      <div class="site-header-inner">
+        <a href="#top" class="brand-lockup" id="start-brand-link" aria-label="DuckCV home">
+          <span class="duck-badge">
+            <img src="./assets/duck.png" alt="DuckCV logo" width="34" height="34">
+          </span>
+          <span class="brand-wordmark">Duck<span class="brand-yellow">CV</span></span>
+        </a>
+        <div class="header-meta">
+          <span class="privacy-pill">100% in your browser · No account · No watermark</span>
+          <button type="button" class="btn btn-secondary btn-sm" id="start-resume-btn" hidden>Resume CV</button>
+          <button type="button" class="btn btn-secondary btn-sm" id="start-open-btn">Open .duckcv.json</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" class="start-main">
+      <section class="hero-strip" aria-labelledby="hero-heading">
+        <div class="hero-copy">
+          <h1 id="hero-heading">Design your own CV.<br><span class="hero-yellow">Completely free.</span></h1>
+          <p class="hero-sub">Pick a template, write on the left and see the finished page while you type. Your text and photo never leave your device.</p>
+        </div>
+        <div class="hero-actions">
+          <button type="button" class="btn btn-primary" id="start-example-btn">Try example</button>
+          <button type="button" class="btn btn-secondary" id="start-blank-btn">Start blank</button>
+        </div>
+      </section>
+
+      <section class="templates-showcase" aria-labelledby="templates-heading">
+        <div class="showcase-bar">
+          <h2 id="templates-heading">Choose from 12 original templates</h2>
+          <span class="showcase-hint">Switch templates anytime without losing your text</span>
+        </div>
+        <div id="start-template-grid" class="start-template-grid" role="list"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- ==================== EDITOR VIEW ==================== -->
+  <div id="editor-view" class="editor-view" hidden>
+    <header class="editor-topbar">
+      <div class="topbar-group">
+        <button type="button" class="brand-btn" id="editor-home-btn" title="Back to templates">
+          <span class="duck-badge duck-badge-sm">
+            <img src="./assets/duck.png" alt="" width="24" height="24">
+          </span>
+          <span class="brand-wordmark brand-wordmark-sm">Duck<span class="brand-yellow">CV</span></span>
+        </button>
+        <div class="topbar-divider" aria-hidden="true"></div>
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-undo" disabled title="Undo (Ctrl+Z)" aria-label="Undo">Undo</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-redo" disabled title="Redo (Ctrl+Y)" aria-label="Redo">Redo</button>
+      </div>
+
+      <div class="topbar-group topbar-center">
+        <button type="button" class="btn btn-secondary btn-sm" id="btn-try-example">Try example</button>
+        <button type="button" class="btn btn-secondary btn-sm" id="btn-save-file">Save design</button>
+        <button type="button" class="btn btn-secondary btn-sm" id="btn-open-file">Open</button>
+        <button type="button" class="btn btn-danger-ghost btn-sm" id="btn-delete-all">Delete everything</button>
+      </div>
+
+      <div class="topbar-group">
+        <span id="save-status" class="save-status" role="status" aria-live="polite">Saved locally</span>
+        <button type="button" class="btn btn-primary btn-sm" id="btn-download-pdf">Download PDF</button>
+      </div>
+    </header>
+
+    <!-- Narrow-viewport tab switcher (<1100px) -->
+    <nav class="narrow-tabs" id="narrow-tabs" aria-label="Editor panels">
+      <button type="button" class="narrow-tab is-active" data-pane="content">Content</button>
+      <button type="button" class="narrow-tab" data-pane="preview">Preview</button>
+      <button type="button" class="narrow-tab" data-pane="design">Design</button>
+    </nav>
+
+    <div class="editor-workspace" id="editor-workspace" data-active-pane="preview">
+      <!-- LEFT PANE: CONTENT -->
+      <aside class="pane pane-content" id="pane-content" aria-label="CV Content">
+        <div class="pane-scroll" id="content-panel-root"></div>
+      </aside>
+
+      <!-- CENTER PANE: LIVE TYPST PREVIEW -->
+      <section class="pane pane-preview" id="pane-preview" aria-label="Live CV preview">
+        <div class="stage-toolbar">
+          <div class="stage-toolbar-left">
+            <span id="page-count-badge" class="page-badge" aria-live="polite">1 page</span>
+            <span id="paper-badge" class="meta-chip">A4</span>
+            <span id="render-state-badge" class="render-badge" hidden>Updating…</span>
+          </div>
+          <div class="stage-toolbar-right">
+            <button type="button" class="btn btn-ghost btn-xs" id="btn-zoom-out" aria-label="Zoom out">−</button>
+            <button type="button" class="btn btn-ghost btn-xs" id="btn-zoom-fit" title="Fit width">Fit</button>
+            <span id="zoom-label" class="zoom-label">100%</span>
+            <button type="button" class="btn btn-ghost btn-xs" id="btn-zoom-in" aria-label="Zoom in">+</button>
+          </div>
+        </div>
+        <div id="stage-warnings" class="stage-warnings" role="status" aria-live="polite"></div>
+        <div id="stage-error" class="stage-error" role="alert" hidden></div>
+        <div class="stage-canvas" id="preview-stage" tabindex="0">
+          <div id="preview-loading" class="preview-loading">
+            <div class="loading-spinner" aria-hidden="true"></div>
+            <p>Starting local Typst layout engine…</p>
+          </div>
+          <div id="preview-pages" class="preview-pages"></div>
+        </div>
+      </section>
+
+      <!-- RIGHT PANE: DESIGN & AGENT -->
+      <aside class="pane pane-design" id="pane-design" aria-label="Design settings">
+        <div class="right-tabs" role="tablist" aria-label="Design mode">
+          <button type="button" role="tab" class="right-tab is-active" id="tab-manual" aria-selected="true" aria-controls="design-panel-root">Design</button>
+          <button type="button" role="tab" class="right-tab" id="tab-agent" aria-selected="false" aria-controls="agent-panel-root">Design Agent</button>
+        </div>
+        <div class="pane-scroll" id="design-panel-root" role="tabpanel" aria-labelledby="tab-manual"></div>
+        <div class="pane-scroll" id="agent-panel-root" role="tabpanel" aria-labelledby="tab-agent" hidden></div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- Hidden file inputs -->
+  <input type="file" id="input-open-duckcv" accept=".json,.duckcv.json,application/json" hidden>
+  <input type="file" id="input-upload-font" accept=".ttf,.otf" hidden>
+
+  <!-- Toast notifications -->
+  <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
+
+  <!-- Confirmation Dialog: Delete Everything -->
+  <dialog id="dialog-delete" class="duck-dialog" aria-labelledby="dialog-delete-title">
+    <form method="dialog" class="dialog-card">
+      <h2 id="dialog-delete-title">Delete everything?</h2>
+      <p>This permanently clears your CV text, uploaded photo, custom fonts, undo history, downloaded design model, and saved browser data on this device. This cannot be undone.</p>
+      <div class="dialog-actions">
+        <button type="button" class="btn btn-secondary" id="dialog-delete-cancel">Cancel</button>
+        <button type="button" class="btn btn-warning" id="dialog-delete-confirm">Delete everything</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script type="module" src="./web/ui/app.js"></script>
+</body>
+</html>

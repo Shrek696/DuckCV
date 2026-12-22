@@ -1,0 +1,569 @@
+{
+  "version": 1,
+  "count": 30,
+  "fonts": [
+    {
+      "id": "inter",
+      "name": "Inter",
+      "category": "sans-serif",
+      "license": "OFL-1.1",
+      "licenseFile": "licenses/inter-LICENSE.txt",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "files": {
+        "regular": "inter-400.ttf",
+        "bold": "inter-700.ttf",
+        "italic": "inter-400i.ttf"
+      }
+    },
+    {
+      "id": "plus-jakarta-sans",
+      "name": "Plus Jakarta Sans",
+      "category": "sans-serif",
+      "license": "OFL-1.1",
+      "licenseFile": "licenses/plus-jakarta-sans-LICENSE.txt",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "files": {
+        "regular": "plus-jakarta-sans-400.ttf",
+        "bold": "plus-jakarta-sans-700.ttf",
+        "italic": "plus-jakarta-sans-400i.ttf"
+      }
+    },
+    {
+      "id": "dm-sans",
+      "name": "DM Sans",
+      "category": "sans-serif",
+      "license": "OFL-1.1",
+      "licenseFile": "licenses/dm-sans-LICENSE.txt",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "files": {
+        "regular": "dm-sans-400.ttf",
+        "bold": "dm-sans-700.ttf",
+        "italic": "dm-sans-400i.ttf"
+      }
+    },
+    {
+      "id": "ibm-plex-sans",
+      "name": "IBM Plex Sans",
+      "category": "sans-serif",
+      "license": "OFL-1.1",
+      "licenseFile": "licenses/ibm-plex-sans-LICENSE.txt",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "files": {
+        "regular": "ibm-plex-sans-400.ttf",
+        "bold": "ibm-plex-sans-700.ttf",
+        "italic": "ibm-plex-sans-400i.ttf"
+      }
+    },
+    {
+      "id": "work-sans",
+      "name": "Work Sans",
+      "category": "sans-serif",
+      "license": "OFL-1.1",
+      "licenseFile": "licenses/work-sans-LICENSE.txt",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "files": {
+        "regular": "work-sans-400.ttf",
+        "bold": "work-sans-700.ttf",
+        "italic": "work-sans-400i.ttf"
+      }
+    },
+    {
+      "id": "public-sans",
+      "name": "Public Sans",
+      "category": "sans-serif",
+      "license": "OFL-1.1",
+      "licenseFile": "licenses/public-sans-LICENSE.txt",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "files": {
+        "regular": "public-sans-400.ttf",
+        "bold": "public-sans-700.ttf",
+        "italic": "public-sans-400i.ttf"
+      }
+    },
+    {
+      "id": "rubik",
+      "name": "Rubik",
+      "category": "sans-serif",
+      "license": "OFL-1.1",
+      "licenseFile": "licenses/rubik-LICENSE.txt",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "files": {
+        "regular": "rubik-400.ttf",
+        "bold": "rubik-700.ttf",
+        "italic": "rubik-400i.ttf"
+      }
+    },
+    {
+      "id": "manrope",
+      "name": "Manrope",
+      "category": "sans-serif",
+      "license": "OFL-1.1",
+      "licenseFile": "licenses/manrope-LICENSE.txt",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "files": {
+        "regular": "manrope-400.ttf",
+        "bold": "manrope-700.ttf"
+      }
+    },
+    {
+      "id": "outfit",
+      "name": "Outfit",
+      "category": "sans-serif",
+      "license": "OFL-1.1",
+      "licenseFile": "licenses/outfit-LICENSE.txt",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "files": {
+        "regular": "outfit-400.ttf",
+        "bold": "outfit-700.ttf"
+      }
+    },
+    {
+      "id": "figtree",
+      "name": "Figtree",
+      "category": "sans-serif",
+      "license": "OFL-1.1",
+      "licenseFile": "licenses/figtree-LICENSE.txt",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "files": {
+        "regular": "figtree-400.ttf",
+        "bold": "figtree-700.ttf",
+        "italic": "figtree-400i.ttf"
+      }
+    },
+    {
+      "id": "albert-sans",
+      "name": "Albert Sans",
+      "category": "sans-serif",
+      "license": "OFL-1.1",
+      "licenseFile": "licenses/albert-sans-LICENSE.txt",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "files": {
+        "regular": "albert-sans-400.ttf",
+        "bold": "albert-sans-700.ttf",
+        "italic": "albert-sans-400i.ttf"
+      }
+    },
+    {
+      "id": "space-grotesk",
+      "name": "Space Grotesk",
+      "category": "sans-serif",
+      "license": "OFL-1.1",
+      "licenseFile": "licenses/space-grotesk-LICENSE.txt",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "files": {
+        "regular": "space-grotesk-400.ttf",
+        "bold": "space-grotesk-700.ttf"
+      }
+    },
+    {
+      "id": "archivo",
+      "name": "Archivo",
+      "category": "sans-serif",
+      "license": "OFL-1.1",
+      "licenseFile": "licenses/archivo-LICENSE.txt",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "files": {
+        "regular": "archivo-400.ttf",
+        "bold": "archivo-700.ttf",
+        "italic": "archivo-400i.ttf"
+      }
+    },
+    {
+      "id": "source-sans-3",
+      "name": "Source Sans 3",
+      "category": "sans-serif",
+      "license": "OFL-1.1",
+      "licenseFile": "licenses/source-sans-3-LICENSE.txt",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "files": {
+        "regular": "source-sans-3-400.ttf",
+        "bold": "source-sans-3-700.ttf",
+        "italic": "source-sans-3-400i.ttf"
+      }
+    },
+    {
+      "id": "fira-sans",
+      "name": "Fira Sans",
+      "category": "sans-serif",
+      "license": "OFL-1.1",
+      "licenseFile": "licenses/fira-sans-LICENSE.txt",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "files": {
+        "regular": "fira-sans-400.ttf",
+        "bold": "fira-sans-700.ttf",
+        "italic": "fira-sans-400i.ttf"
+      }
+    },
+    {
+      "id": "nunito-sans",
+      "name": "Nunito Sans",
+      "category": "sans-serif",
+      "license": "OFL-1.1",
+      "licenseFile": "licenses/nunito-sans-LICENSE.txt",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "files": {
+        "regular": "nunito-sans-400.ttf",
+        "bold": "nunito-sans-700.ttf",
+        "italic": "nunito-sans-400i.ttf"
+      }
+    },
+    {
+      "id": "source-serif-4",
+      "name": "Source Serif 4",
+      "category": "serif",
+      "license": "OFL-1.1",
+      "licenseFile": "licenses/source-serif-4-LICENSE.txt",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "files": {
+        "regular": "source-serif-4-400.ttf",
+        "bold": "source-serif-4-700.ttf",
+        "italic": "source-serif-4-400i.ttf"
+      }
+    },
+    {
+      "id": "eb-garamond",
+      "name": "EB Garamond",
+      "category": "serif",
+      "license": "OFL-1.1",
+      "licenseFile": "licenses/eb-garamond-LICENSE.txt",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "files": {
+        "regular": "eb-garamond-400.ttf",
+        "bold": "eb-garamond-700.ttf",
+        "italic": "eb-garamond-400i.ttf"
+      }
+    },
+    {
+      "id": "libre-baskerville",
+      "name": "Libre Baskerville",
+      "category": "serif",
+      "license": "OFL-1.1",
+      "licenseFile": "licenses/libre-baskerville-LICENSE.txt",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "files": {
+        "regular": "libre-baskerville-400.ttf",
+        "bold": "libre-baskerville-700.ttf",
+        "italic": "libre-baskerville-400i.ttf"
+      }
+    },
+    {
+      "id": "lora",
+      "name": "Lora",
+      "category": "serif",
+      "license": "OFL-1.1",
+      "licenseFile": "licenses/lora-LICENSE.txt",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "files": {
+        "regular": "lora-400.ttf",
+        "bold": "lora-700.ttf",
+        "italic": "lora-400i.ttf"
+      }
+    },
+    {
+      "id": "merriweather",
+      "name": "Merriweather",
+      "category": "serif",
+      "license": "OFL-1.1",
+      "licenseFile": "licenses/merriweather-LICENSE.txt",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "files": {
+        "regular": "merriweather-400.ttf",
+        "bold": "merriweather-700.ttf",
+        "italic": "merriweather-400i.ttf"
+      }
+    },
+    {
+      "id": "crimson-pro",
+      "name": "Crimson Pro",
+      "category": "serif",
+      "license": "OFL-1.1",
+      "licenseFile": "licenses/crimson-pro-LICENSE.txt",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "files": {
+        "regular": "crimson-pro-400.ttf",
+        "bold": "crimson-pro-700.ttf",
+        "italic": "crimson-pro-400i.ttf"
+      }
+    },
+    {
+      "id": "cormorant-garamond",
+      "name": "Cormorant Garamond",
+      "category": "serif",
+      "license": "OFL-1.1",
+      "licenseFile": "licenses/cormorant-garamond-LICENSE.txt",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "files": {
+        "regular": "cormorant-garamond-400.ttf",
+        "bold": "cormorant-garamond-700.ttf",
+        "italic": "cormorant-garamond-400i.ttf"
+      }
+    },
+    {
+      "id": "spectral",
+      "name": "Spectral",
+      "category": "serif",
+      "license": "OFL-1.1",
+      "licenseFile": "licenses/spectral-LICENSE.txt",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "files": {
+        "regular": "spectral-400.ttf",
+        "bold": "spectral-700.ttf",
+        "italic": "spectral-400i.ttf"
+      }
+    },
+    {
+      "id": "fraunces",
+      "name": "Fraunces",
+      "category": "serif",
+      "license": "OFL-1.1",
+      "licenseFile": "licenses/fraunces-LICENSE.txt",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "files": {
+        "regular": "fraunces-400.ttf",
+        "bold": "fraunces-700.ttf",
+        "italic": "fraunces-400i.ttf"
+      }
+    },
+    {
+      "id": "playfair-display",
+      "name": "Playfair Display",
+      "category": "serif",
+      "license": "OFL-1.1",
+      "licenseFile": "licenses/playfair-display-LICENSE.txt",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "files": {
+        "regular": "playfair-display-400.ttf",
+        "bold": "playfair-display-700.ttf",
+        "italic": "playfair-display-400i.ttf"
+      }
+    },
+    {
+      "id": "ibm-plex-serif",
+      "name": "IBM Plex Serif",
+      "category": "serif",
+      "license": "OFL-1.1",
+      "licenseFile": "licenses/ibm-plex-serif-LICENSE.txt",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "files": {
+        "regular": "ibm-plex-serif-400.ttf",
+        "bold": "ibm-plex-serif-700.ttf",
+        "italic": "ibm-plex-serif-400i.ttf"
+      }
+    },
+    {
+      "id": "bitter",
+      "name": "Bitter",
+      "category": "serif",
+      "license": "OFL-1.1",
+      "licenseFile": "licenses/bitter-LICENSE.txt",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "files": {
+        "regular": "bitter-400.ttf",
+        "bold": "bitter-700.ttf",
+        "italic": "bitter-400i.ttf"
+      }
+    },
+    {
+      "id": "jetbrains-mono",
+      "name": "JetBrains Mono",
+      "category": "monospace",
+      "license": "OFL-1.1",
+      "licenseFile": "licenses/jetbrains-mono-LICENSE.txt",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "files": {
+        "regular": "jetbrains-mono-400.ttf",
+        "bold": "jetbrains-mono-700.ttf",
+        "italic": "jetbrains-mono-400i.ttf"
+      }
+    },
+    {
+      "id": "ibm-plex-mono",
+      "name": "IBM Plex Mono",
+      "category": "monospace",
+      "license": "OFL-1.1",
+      "licenseFile": "licenses/ibm-plex-mono-LICENSE.txt",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "files": {
+        "regular": "ibm-plex-mono-400.ttf",
+        "bold": "ibm-plex-mono-700.ttf",
+        "italic": "ibm-plex-mono-400i.ttf"
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "id": "nordic-clean",
+      "label": "Nordic Clean",
+      "note": "Crisp modern sans for tech and product roles",
+      "heading": "inter",
+      "body": "inter"
+    },
+    {
+      "id": "editorial-serif",
+      "label": "Editorial Classic",
+      "note": "Refined serif headings paired with neutral sans body",
+      "heading": "playfair-display",
+      "body": "source-sans-3"
+    },
+    {
+      "id": "swiss-clarity",
+      "label": "Swiss Clarity",
+      "note": "Geometric structure with high-legibility body copy",
+      "heading": "plus-jakarta-sans",
+      "body": "ibm-plex-sans"
+    },
+    {
+      "id": "academic-oxford",
+      "label": "Academic Formal",
+      "note": "Traditional book serif for research, law, and academia",
+      "heading": "eb-garamond",
+      "body": "eb-garamond"
+    },
+    {
+      "id": "modern-studio",
+      "label": "Modern Studio",
+      "note": "Expressive grotesque headings with clean readable sans",
+      "heading": "space-grotesk",
+      "body": "dm-sans"
+    },
+    {
+      "id": "humanist-warm",
+      "label": "Warm Humanist",
+      "note": "Approachable serif headlines with friendly sans text",
+      "heading": "fraunces",
+      "body": "work-sans"
+    },
+    {
+      "id": "executive-press",
+      "label": "Executive Press",
+      "note": "Authoritative serif paired with structured IBM Plex",
+      "heading": "source-serif-4",
+      "body": "ibm-plex-sans"
+    },
+    {
+      "id": "engineering-mono",
+      "label": "Engineering Crisp",
+      "note": "Technical clarity for software and systems engineers",
+      "heading": "ibm-plex-mono",
+      "body": "ibm-plex-sans"
+    },
+    {
+      "id": "magazine-vienna",
+      "label": "Magazine Contrast",
+      "note": "High-contrast display serif with airy sans body",
+      "heading": "cormorant-garamond",
+      "body": "manrope"
+    },
+    {
+      "id": "public-minimal",
+      "label": "Civic Minimal",
+      "note": "Calm, high-contrast public-sector readability",
+      "heading": "public-sans",
+      "body": "public-sans"
+    },
+    {
+      "id": "literary-lora",
+      "label": "Literary Balance",
+      "note": "Balanced contemporary serif with crisp Fira Sans",
+      "heading": "lora",
+      "body": "fira-sans"
+    },
+    {
+      "id": "sharp-product",
+      "label": "Sharp Product",
+      "note": "Tight display sans with clean geometric body",
+      "heading": "outfit",
+      "body": "figtree"
+    }
+  ]
+}

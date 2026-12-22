@@ -1,0 +1,22 @@
+{
+  "name": "duckcv",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Design your own CV. Completely free.",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/test.mjs",
+    "test:model": "node tests/agent-wishes.mjs",
+    "fetch-fonts": "node scripts/fetch-fonts.mjs",
+    "thumbnails": "node scripts/render-templates.mjs"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "4.3.2"
+  },
+  "devDependencies": {
+    "pdfjs-dist": "6.5.438",
+    "playwright": "1.66.1"
+  }
+}
